@@ -1,8 +1,14 @@
 # Data Mining and Analytics
 
-An interactive data science application exploring classification,
-clustering, dimensionality reduction, association rule mining
-and natural language processing using real-world datasets.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://data-mining-and-analytics.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
+![Data Science](https://img.shields.io/badge/Data-Science-blue)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+
+An interactive data mining and analytics application exploring
+income prediction, population segmentation, market basket analysis
+and sentiment classification using real-world datasets.
 
 Developed by **John Bernard Conteh**.
 
