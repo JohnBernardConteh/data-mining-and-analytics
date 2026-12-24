@@ -32,7 +32,7 @@ from mlxtend.frequent_patterns import apriori, association_rules
 
 # Set project directories
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "data"
+DATA = ROOT / "datasets"
 ARTIFACTS = ROOT / "artifacts"
 
 ARTIFACTS.mkdir(exist_ok=True)
