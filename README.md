@@ -4,7 +4,6 @@
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
 ![Data Science](https://img.shields.io/badge/Data-Science-blue)
-![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 An interactive data mining and analytics application exploring
 income prediction, population segmentation, market basket analysis
